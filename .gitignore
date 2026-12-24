@@ -1,0 +1,12 @@
+# 参考原书 PDF（受版权保护，仅本地保留，不提交仓库）
+*.pdf
+
+# 个人决策历史与基准档案（含隐私信息，仅本地沉淀）
+history/*
+!history/.gitkeep
+
+# 系统与 Python 缓存
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo

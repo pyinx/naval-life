@@ -1,0 +1,4 @@
+interface:
+  display_name: "Naval Life｜纳瓦尔人生决策系统"
+  short_description: "基于纳瓦尔核心思想的个体人生决策与规划系统：先查档案与澄清约束，精准路由 9 大子模块，输出硬核裁决、停止清单与复盘沉淀"
+  default_prompt: "使用 $naval-life 帮我做这个人生决策与规划，先核实关键约束，再给明确裁决和停止清单。"
